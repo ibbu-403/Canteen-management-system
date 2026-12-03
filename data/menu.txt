@@ -1,0 +1,10 @@
+1|Chicken Biryani|Rice|280
+2|Zinger Burger|Fast Food|350
+3|Chicken Karahi|Main Course|450
+4|Chicken Roll|Fast Food|200
+5|Fries|Snacks|150
+6|Samosa|Snacks|50
+7|Chai|Beverages|60
+8|Cold Drink|Beverages|90
+9|Paratha Roll|Breakfast|180
+10|Fresh Lime|Beverages|120
