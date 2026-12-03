@@ -1,0 +1,16 @@
+L|Academic Block
+L|Canteen
+L|Hostel 1
+L|Hostel 2
+L|Hostel 3
+L|Library
+L|Sports Complex
+E|Canteen|Hostel 1|300
+E|Canteen|Hostel 2|500
+E|Hostel 1|Hostel 2|100
+E|Hostel 1|Library|400
+E|Canteen|Academic Block|250
+E|Academic Block|Library|150
+E|Hostel 2|Hostel 3|200
+E|Hostel 3|Sports Complex|350
+E|Library|Sports Complex|600
