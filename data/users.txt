@@ -1,3 +1,4 @@
-admin|Administrator|admin123|admin
+12|ali|pop|customer
 staff1|Canteen Staff|staff123|staff
 cust1|Ali Khan|cust123|customer
+admin|Administrator|admin123|admin

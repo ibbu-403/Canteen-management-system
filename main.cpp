@@ -1,4 +1,5 @@
-
+//g++ -std=c++17 main.cpp -o canteen.exe
+//.\canteen.exe
 #include "Types.h"
 #include "User.h"
 #include "Menu.h"
