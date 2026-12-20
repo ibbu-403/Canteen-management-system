@@ -1,9 +1,4 @@
-// ============================================================
-// Performance.h  --  ZAINAB
-// F9: Performance analysis. Times sorting, searching and routing on
-//     generated data and prints the result next to the theory.
-// ============================================================
-#pragma once
+
 #include <random>
 #include <algorithm>
 #include "Types.h"

@@ -1,8 +1,4 @@
-// ============================================================
-// Cart.h  --  ZAINAB
-// F4: Shopping cart. Items are kept in a LINKED LIST; "Undo last
-//     cart action" uses a STACK implemented with an ARRAY.
-// ============================================================
+
 #pragma once
 #include "Types.h"
 

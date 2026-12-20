@@ -1,7 +1,4 @@
-// ============================================================
-// Types.h  --  SHARED (both members)
-// Common structs and input/output helpers used by every file.
-// ============================================================
+
 #pragma once
 #include <iostream>
 #include <iomanip>

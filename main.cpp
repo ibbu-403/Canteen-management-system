@@ -1,9 +1,4 @@
-// ============================================================
-// GIKI Canteen Order & Delivery Management System
-// CS-214 Data Structures & Algorithms -- Semester Project
-// main.cpp -- IBRAHEEM (login flow). Everything else lives in the headers.
-// Build:  g++ -std=c++17 main.cpp -o canteen      Run from the project folder.
-// ============================================================
+
 #include "Types.h"
 #include "User.h"
 #include "Menu.h"

@@ -1,8 +1,4 @@
-// ============================================================
-// StaffMenu.h  --  ZAINAB
-// Canteen staff: process the pending queue, track active orders,
-// update order status and hand finished orders to the history.
-// ============================================================
+
 #pragma once
 #include "Types.h"
 #include "Orders.h"

@@ -1,10 +1,4 @@
-// ============================================================
-// Menu.h  --  IBRAHEEM
-// F2: Menu management with a BINARY SEARCH TREE (keyed by item name),
-//     RECURSION (insert / delete / in-order traversal), FILE HANDLING.
-// F3: Search (BST by name, HASH MAP by ID) and SORTING
-//     (Merge Sort and Bubble Sort on arrays) with execution timing.
-// ============================================================
+
 #pragma once
 #include <fstream>
 #include "Types.h"

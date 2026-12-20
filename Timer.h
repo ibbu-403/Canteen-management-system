@@ -1,8 +1,4 @@
-// ============================================================
-// Timer.h  --  ZAINAB
-// F9: measures execution time with <chrono>.
-// ============================================================
-#pragma once
+
 #include <chrono>
 
 class Timer {

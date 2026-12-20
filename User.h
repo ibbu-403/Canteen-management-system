@@ -1,8 +1,4 @@
-// ============================================================
-// User.h  --  IBRAHEEM
-// F1: Registration / Login using a hand-made HASH MAP
-//     (array of buckets + linked list chaining) and FILE HANDLING.
-// ============================================================
+
 #pragma once
 #include <fstream>
 #include <algorithm>

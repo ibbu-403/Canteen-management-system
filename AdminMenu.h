@@ -1,9 +1,4 @@
-// ============================================================
-// AdminMenu.h  --  IBRAHEEM
-// Admin: manage menu items, users, campus locations and paths,
-// view order logs / sales, run the performance analysis.
-// Changes are saved to the data files straight away.
-// ============================================================
+
 #pragma once
 #include "Types.h"
 #include "User.h"

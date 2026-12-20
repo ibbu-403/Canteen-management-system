@@ -1,8 +1,4 @@
-// ============================================================
-// History.h  --  IBRAHEEM
-// F8: Completed orders. Uses a STACK (linked list, top = most recent
-//     order) and FILE HANDLING (data/orders.log).
-// ============================================================
+
 #pragma once
 #include <fstream>
 #include <algorithm>

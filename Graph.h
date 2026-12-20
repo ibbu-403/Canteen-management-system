@@ -1,9 +1,4 @@
-// ============================================================
-// Graph.h  --  ZAINAB
-// F7: Campus map as a GRAPH (adjacency list). Shortest delivery route
-//     with DIJKSTRA'S algorithm (array version, O(V^2)); the route is
-//     built with RECURSION. FILE HANDLING for data/map.txt.
-// ============================================================
+
 #pragma once
 #include <map>
 #include <fstream>

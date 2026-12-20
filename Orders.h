@@ -1,8 +1,4 @@
-// ============================================================
-// Orders.h  --  ZAINAB
-// F5: Pending orders in a QUEUE (linked list, first-in first-out).
-// F6: Active orders (being prepared / delivered) in a LINKED LIST.
-// ============================================================
+
 #pragma once
 #include "Types.h"
 #include "Cart.h"

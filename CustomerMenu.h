@@ -1,8 +1,4 @@
-// ============================================================
-// CustomerMenu.h  --  ZAINAB
-// Everything a customer can do: browse / search / sort the menu,
-// manage the cart (with undo), place orders, track orders, see history.
-// ============================================================
+
 #pragma once
 #include "Types.h"
 #include "Menu.h"
