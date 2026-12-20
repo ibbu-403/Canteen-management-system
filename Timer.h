@@ -1,7 +1,7 @@
 
 #include <chrono>
 
-class Timer {
+class Timer{
     std::chrono::high_resolution_clock::time_point t0;
 public:
     void start() { t0 = std::chrono::high_resolution_clock::now(); }
